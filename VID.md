@@ -7,7 +7,7 @@
 - [Week 3 "Intereren"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-3)
 - [Week 4 "Start styling"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-4)
 - [Week 5 "Feedback & user trip pages"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-5)
-- [Week 6 "Feedback"]()
+- [Week 6 "Feedback + "](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-6)
 
 ## Sketch notes!
 ### One primary action per screen &  Progressive disclosure
