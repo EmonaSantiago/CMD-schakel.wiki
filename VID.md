@@ -2,11 +2,11 @@
 ### Navigatie
 - [Sketch Notes](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID/_edit#sketch-notes)
 - [Miro bord](https://miro.com/app/board/uXjVPno0mZ0=/) <- Hierin is mijn werk te vinden.
-- [Week 1 "kick off"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID/_edit#week-1)
-- [Week 2 "basis opzet" ](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID/_edit#week-2)
+- [Week 1 "kick off"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-1)
+- [Week 2 "basis opzet" ](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-2)
 - [Week 3 "Intereren"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-3)
-- [Week 4 "Start styling"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID/_edit#week-4)
-- [Week 5 "Feedback & user trip pages"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID/_edit#week-5)
+- [Week 4 "Start styling"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-4)
+- [Week 5 "Feedback & user trip pages"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-5)
 
 ## Sketch notes!
 ### One primary action per screen &  Progressive disclosure
