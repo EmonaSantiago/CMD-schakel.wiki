@@ -5,6 +5,9 @@ Navigatie door NPD
 - [Week 3 "Ontwerphandleiding, MoSCoW, Programma van Eisen, Storyboard"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-3)
 - [Week 4 "Harris profiel, UX storyboards en proces data voor de posters"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-4)
 - [Week 5 "Expo plan, Posters"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-5)
+
+Docent: Bobby Voeten.
+Klas: Oker 1ste jaars 2023.
  
 
 ## Week 1
