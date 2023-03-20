@@ -7,6 +7,7 @@ Navigatie door NPD
 - [Week 5 "Expo plan, Posters"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-5)
 
 Docent: Bobby Voeten.
+
 Klas: Oker 1ste jaars 2023.
  
 
