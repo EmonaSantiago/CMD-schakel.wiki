@@ -1,9 +1,9 @@
 # New Product Development 
 Navigatie door NPD
 - [Week 1 "Werk groep"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-1)
-- [Week 2 "System map"]()
-- [Week 3 "Ontwerphandleiding, MoSCoW, Programma van Eisen, Storyboard"]()
-- [Week 4 "Harris profiel, UX storyboards en proces data voor de posters"]()
+- [Week 2 "System map"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-2)
+- [Week 3 "Ontwerphandleiding, MoSCoW, Programma van Eisen, Storyboard"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-3)
+- [Week 4 "Harris profiel, UX storyboards en proces data voor de posters"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-4)
 - [Week 5 "Expo plan, Posters"]()
  
 
