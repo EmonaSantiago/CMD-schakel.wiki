@@ -7,6 +7,7 @@
 - [Week 3 "Intereren"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-3)
 - [Week 4 "Start styling"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-4)
 - [Week 5 "Feedback & user trip pages"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-5)
+- [Week 6 "Feedback"]()
 
 ## Sketch notes!
 ### One primary action per screen &  Progressive disclosure
@@ -63,5 +64,11 @@ In week 5 ben ik de feedback van week 4 gaan toepassen. Zo heb ik ook gewerkt aa
 <img width="1367" alt="Schermafbeelding 2023-03-20 om 14 57 23" src="https://user-images.githubusercontent.com/90447045/226362485-82a499c0-ea8c-4b27-b273-3d5dfc95ab72.png">
 <img width="1528" alt="Schermafbeelding 2023-03-20 om 14 57 48" src="https://user-images.githubusercontent.com/90447045/226362521-910d6fd6-2a42-44d1-bbdc-1dbcd049922b.png">
 
+## Week 6
+Versie 03.
 
+<img width="432" alt="Schermafbeelding 2023-03-20 om 15 09 39" src="https://user-images.githubusercontent.com/90447045/226365839-e13670f3-eb85-4d64-8bde-c2de77e28e90.png">
+<img width="1015" alt="Schermafbeelding 2023-03-20 om 15 09 52" src="https://user-images.githubusercontent.com/90447045/226365890-15a2814c-7e24-4c1e-94c8-3db8bfa62b9e.png">
+<img width="1001" alt="Schermafbeelding 2023-03-20 om 15 10 07" src="https://user-images.githubusercontent.com/90447045/226365910-67d67b6d-115d-41ba-aa12-d1e34080de2f.png">
+<img width="1020" alt="Schermafbeelding 2023-03-20 om 15 10 22" src="https://user-images.githubusercontent.com/90447045/226365944-8c8449dc-ddbe-48ae-af84-00cc02330399.png">
 
