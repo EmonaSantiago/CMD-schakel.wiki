@@ -2,7 +2,7 @@
 Navigatie door NPD
 - [Week 1 "Werk groep"](https://github.com/EmonaSantiago/CMD-schakel/wiki/NPD#week-1)
 - [Week 2 "System map"]()
-- [Week 3 "Ontwerphandleiding, MoSCoW, Programma van Eisen, Storyboards"]()
+- [Week 3 "Ontwerphandleiding, MoSCoW, Programma van Eisen, Storyboard"]()
 - [Week 4 "Harris profiel, UX storyboards en proces data voor de posters"]()
 - [Week 5 "Expo plan, Posters"]()
  
@@ -30,13 +30,24 @@ De Programma van Eisen is erg te vergelijken met de Methode die bij FDND wordt g
 Heb uiteindelijk 3 onderwerpen behandeld. Ben stickers gaan plakken bij de leukste onderdelen.
 
 <img width="593" alt="Schermafbeelding 2023-03-20 om 15 49 15" src="https://user-images.githubusercontent.com/90447045/226377168-5391504e-f9f5-442f-8e84-0f1d289ac484.png">
-
-### Story boards 
-
 <img width="500" alt="Schermafbeelding 2023-03-20 om 15 54 11" src="https://user-images.githubusercontent.com/90447045/226379006-147842c2-1fb1-4673-bd52-8e8f1edc7ea3.png">
+
+### Week 4
+- We gaan deze werkgroep aan de slag met conceptualiseren door middel van het Harris profiel, UX storyboards en proces data voor de posters.
+
 <img width="586" alt="Schermafbeelding 2023-03-20 om 15 54 27" src="https://user-images.githubusercontent.com/90447045/226379030-c6d7e0a6-4828-4734-981b-9a4b95584681.png">
 <img width="567" alt="Schermafbeelding 2023-03-20 om 15 54 44" src="https://user-images.githubusercontent.com/90447045/226379046-0f0f4f8f-ff1a-470e-bb45-7dfeea74ae2b.png">
 <img width="574" alt="Schermafbeelding 2023-03-20 om 15 54 58" src="https://user-images.githubusercontent.com/90447045/226379059-588ab5d7-f123-4d22-b4d9-1524d3efdd18.png">
 <img width="558" alt="Schermafbeelding 2023-03-20 om 15 55 15" src="https://user-images.githubusercontent.com/90447045/226379085-aa4439a0-4f98-4fbe-9c01-e01541f6af27.png">
 <img width="511" alt="Schermafbeelding 2023-03-20 om 15 55 29" src="https://user-images.githubusercontent.com/90447045/226379099-af83a0ce-9f5b-49d7-a2fa-77fba59540cb.png">
+
+### Posters 
+<img width="625" alt="Schermafbeelding 2023-03-20 om 15 59 43" src="https://user-images.githubusercontent.com/90447045/226380389-641dbe91-17b3-45f1-a3b4-fa6a1004a1a5.png">
+
+<img width="1615" alt="Schermafbeelding 2023-03-20 om 16 00 08" src="https://user-images.githubusercontent.com/90447045/226380409-fbdab715-3078-4ffa-8a23-98bf6dcfce5a.png">
+
+<img width="622" alt="Schermafbeelding 2023-03-20 om 16 01 45" src="https://user-images.githubusercontent.com/90447045/226380883-ae790fc1-0339-4274-ad95-484057c8fa82.png">
+
+![IMG_6640](https://user-images.githubusercontent.com/90447045/226381185-ea5e9907-fdb6-4ef9-8c77-d121610e278e.jpg)
+
 
