@@ -4,6 +4,7 @@ Wennen aan rooster/hva + Huiswerk volgen op DLO is de grootste challenge voor nu
 <img width="800" alt="Schermafbeelding 2023-02-15 om 14 35 08" src="https://user-images.githubusercontent.com/90447045/219041999-a3b257fe-756d-48ae-82c6-6517af5e0612.png">
 
 # CMD ervaring
+Ingedeeld in 2 klassen. Klas Oker & Klas Roze, heb veel nieuwe vrienden kunnen maken. 
 
 ## CMD 
 Cmd erg interessante ervaring. Heb me erg kunnen verdiepen in de fase “Analyseren & Ontwerpen” van de DLC. Dit onderdeel vind ik altijd leuk, Ook heb ik veel nieuws geleerd. Ik merkte gelijk dat bij FDND het 1ste week in een sprint het meestal gaat om “Analyseren & Ontwerpen” Maar bij CMD heb ik dit in de 9 weken alleen zitten toe te passen. Zo heb ik veel manieren kunnen leren om te brainstormen, docuemnteren en ontwerpen. 
