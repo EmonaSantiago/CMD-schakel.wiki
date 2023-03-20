@@ -32,7 +32,7 @@ Heb uiteindelijk 3 onderwerpen behandeld. Ben stickers gaan plakken bij de leuks
 <img width="593" alt="Schermafbeelding 2023-03-20 om 15 49 15" src="https://user-images.githubusercontent.com/90447045/226377168-5391504e-f9f5-442f-8e84-0f1d289ac484.png">
 <img width="500" alt="Schermafbeelding 2023-03-20 om 15 54 11" src="https://user-images.githubusercontent.com/90447045/226379006-147842c2-1fb1-4673-bd52-8e8f1edc7ea3.png">
 
-### Week 4
+## Week 4
 - We gaan deze werkgroep aan de slag met conceptualiseren door middel van het Harris profiel, UX storyboards en proces data voor de posters.
 
 <img width="586" alt="Schermafbeelding 2023-03-20 om 15 54 27" src="https://user-images.githubusercontent.com/90447045/226379030-c6d7e0a6-4828-4734-981b-9a4b95584681.png">
@@ -49,5 +49,9 @@ Heb uiteindelijk 3 onderwerpen behandeld. Ben stickers gaan plakken bij de leuks
 <img width="622" alt="Schermafbeelding 2023-03-20 om 16 01 45" src="https://user-images.githubusercontent.com/90447045/226380883-ae790fc1-0339-4274-ad95-484057c8fa82.png">
 
 ![IMG_6640](https://user-images.githubusercontent.com/90447045/226381185-ea5e9907-fdb6-4ef9-8c77-d121610e278e.jpg)
+
+## Week 5
+Ik heb de taak gekregen om te werken aan de Story Board. 
+<img width="1124" alt="Schermafbeelding 2023-03-20 om 16 07 05" src="https://user-images.githubusercontent.com/90447045/226382352-8584f310-059e-49ca-b652-48dceb5a2680.png">
 
 
