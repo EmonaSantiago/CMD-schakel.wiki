@@ -9,6 +9,10 @@
 - [Week 5 "Feedback & user trip pages"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-5)
 - [Week 6 "Feedback"](https://github.com/EmonaSantiago/CMD-schakel/wiki/VID#week-6)
 
+Docent: Nicole Frank.
+
+Klas: Oker 1ste jaars 2023.
+
 ## Sketch notes!
 ### One primary action per screen &  Progressive disclosure
 <img width="500" alt="Schermafbeelding 2023-03-20 om 13 42 43" src="https://user-images.githubusercontent.com/90447045/226342050-2431cf56-a360-495a-8805-af558b07602f.png">
